@@ -1,5 +1,3 @@
-# Deployment
-
 ## 배포 절차(CI/CD 파이프라인)
 
 ### Frontend

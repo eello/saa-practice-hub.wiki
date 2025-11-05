@@ -1,12 +1,3 @@
-# Infrastructure
-
-## 📚 목차
-- [[Overview]]
-- [[System Architecture]]
-- [[Infrastructure]]
-- [[Service Design]]
-- [[Deployment Pipeline]]
-
 ## Region
 
 - ap-northeast-2(서울)

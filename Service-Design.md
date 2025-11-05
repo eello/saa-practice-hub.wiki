@@ -1,5 +1,3 @@
-# Service Design
-
 ## API 명세서
 
 ### Base URL
@@ -201,7 +199,6 @@
   "explanation": "- **S3 Transfer Acceleration (TA)** 는 전 세계...",
   "total_question_count": 50
 }
-
 ```
 
 ### 퀴즈 북마크
